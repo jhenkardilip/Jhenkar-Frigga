@@ -1,3 +1,5 @@
+# TaskFlow – Project and Task Management System
+
 ## AI-Assisted Development Using Code0
 
 Code0 was used during the development process to analyse the TaskFlow codebase and understand its architecture.
@@ -16,8 +18,6 @@ Code0 was used during the development process to analyse the TaskFlow codebase a
 
 Additional implementation and manual testing were performed independently.
 
-
-<!-- # TaskFlow – Project and Task Management System
 
 TaskFlow is a full-stack MERN application for planning projects and tracking the tasks inside them. It has a React single-page frontend and an Express REST API backed by MongoDB through Mongoose. Every count, chart, list and table in the UI is loaded from MongoDB through the API. There is no mock data.
 
@@ -1304,4 +1304,4 @@ Possible next steps: pagination, refresh tokens, password reset, project archivi
 
 ---
 
-Built as a complete MERN technical assessment project. The source can be opened directly in VS Code; install dependencies in `server/` and `client/` and follow the [Quick start](#quick-start). -->
+Built as a complete MERN technical assessment project. The source can be opened directly in VS Code; install dependencies in `server/` and `client/` and follow the [Quick start](#quick-start).
